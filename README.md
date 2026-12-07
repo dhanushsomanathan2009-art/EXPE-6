@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:DHANUSHKUMAR S | | **Reg. No.:26018607| |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
